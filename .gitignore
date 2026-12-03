@@ -1,0 +1,32 @@
+# Sensitive files
+.env
+.env.*
+!.env.example
+application-local.properties
+application-secret.properties
+
+# Java and Spring Boot
+target/
+*.class
+*.log
+
+# React
+node_modules/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Operating System
+.DS_Store
+Thumbs.db
+
+# macOS unnecessary files
+__MACOSX/
+._*
+
+# Other project
+/t-ecom/
